@@ -118,16 +118,6 @@ index=* sourcetype="WinEventLog:Security" EventCode=4625 earliest=-24h
 
 Successfully identified six matching events in Splunk.
 
-## 6. Investigation Findings
-
-| Field | Observed Value |
-|---|---|
-| Event ID | 4625 |
-| Event Description | An account failed to log on |
-| Host | DESKTOP-43VJM60 |
-| Account | SIEM |
-| Source IP | 127.0.0.1 |
-| Number of Events | 6 |
 
 ## 7. Analysis
 
@@ -139,7 +129,7 @@ The events were generated intentionally as part of the lab exercise. Therefore, 
 
 **Classification: Benign / Expected Lab Activity**
 
-## 7. Key Investigation Observations
+## 8. Key Investigation Observations
 
 The following details were identified during the investigation:
 
@@ -152,6 +142,24 @@ The following details were identified during the investigation:
 | Source IP Address | 127.0.0.1 |
 | Total Failed Attempts | 6 |
 | Activity Classification | Benign / Expected Lab Activity |
+
+
+
+## 9. Investigation Evidence
+
+### Evidence 01: Windows Event ID 4625
+
+This screenshot shows a failed authentication event
+recorded in Windows Event Viewer.
+
+![Windows Event 4625](Evidence/03-Windows-4625-Event.png)
+
+### Evidence 02: Splunk SIEM Search Results
+
+This screenshot shows six Windows failed login events
+identified using Splunk Enterprise.
+
+![Splunk Results](Evidence/04-Splunk-4625-Events.png)
 
 ### Source IP Analysis
 
@@ -167,3 +175,5 @@ The failed login attempts were intentionally generated locally during the contro
 - No evidence from this exercise confirms an external attacker or system compromise.
 
 **Final Classification:** Benign / Expected Lab Activity.
+
+
