@@ -139,4 +139,31 @@ The events were generated intentionally as part of the lab exercise. Therefore, 
 
 **Classification: Benign / Expected Lab Activity**
 
-These
+## 7. Key Investigation Observations
+
+The following details were identified during the investigation:
+
+| Investigation Parameter | Observed Value |
+|---|---|
+| Event ID | 4625 |
+| Event Description | An account failed to log on |
+| Affected Username | SIEM |
+| Hostname | DESKTOP-43VJM60 |
+| Source IP Address | 127.0.0.1 |
+| Total Failed Attempts | 6 |
+| Activity Classification | Benign / Expected Lab Activity |
+
+### Source IP Analysis
+
+The source IP address observed was `127.0.0.1`, which is a loopback address.
+
+The failed login attempts were intentionally generated locally during the controlled lab exercise. Therefore, this activity was expected and not identified as a malicious attack.
+
+### SOC Analyst Assessment
+
+- Six failed authentication events were identified.
+- All observed events were associated with Event ID 4625.
+- The activity was generated intentionally for testing.
+- No evidence from this exercise confirms an external attacker or system compromise.
+
+**Final Classification:** Benign / Expected Lab Activity.
